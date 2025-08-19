@@ -32,13 +32,13 @@ As mentioned this USB Volume, Bass, and Treble Control use a rotary encoder as t
 
 It is possible to replace the four pushbuttons that control the bass and treble with two rotary controls. Schematic2 gives the details and the source code is in Sketch2.ino. The two pushbuttons on each control are used to give a bass boost and treble boost respectively.
 
-<img src="https://github.com/user-attachments/assets/08573bb2-27c1-4fd7-9848-052a3110c439" width="687" height="462" />
+<img src="https://github.com/user-attachments/assets/d7d7a752-10e3-466d-8841-fb7dfae4e4c4" width="636" height="525" />
 
 ### Use a Sparkfun Pro Micro and DFRobot Beetle for a Smaller Case
 
 You can use the smaller version of the Arduino Micro namely the Sparkfun Pro Micro to make a smaller enclosure for the Bass Treble Volume and Keyboard LED USB Controller. Photo5 and Photo6 gives the details of the build and you can use Sketch3.ino for the Pro Micro.
 
-<img src="https://github.com/user-attachments/assets/d7d7a752-10e3-466d-8841-fb7dfae4e4c4" width="636" height="525" />
+<img src="https://github.com/user-attachments/assets/08573bb2-27c1-4fd7-9848-052a3110c439" width="687" height="462" />
 
 A recent addition, and even smaller MCU board that can also be used, is the **DFRobot Beetle** https://www.dfrobot.com/wiki/index.php/Beetle_SKU:DFR0282. You can use Beetle.ino for the Arduino sketch.
 
