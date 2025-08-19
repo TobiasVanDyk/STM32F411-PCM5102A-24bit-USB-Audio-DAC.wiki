@@ -1,6 +1,6 @@
 # Bass, Treble, and Volume USB Controller with Keyboard LED
 
-<img src="images/photo6.jpg" width="450" />
+<img src="https://github.com/user-attachments/assets/1d2431d9-00d5-41ee-abaa-74748d240023" width="450" />
 
 For more details please see the [**Instructables project**](https://www.instructables.com/id/Bass-Treble-and-Volume-USB-Controller-With-Keyboar/)
 
@@ -19,11 +19,11 @@ I have a Creative SoundBlaster Audigy in my main desktop computer and I needed a
 
 Details are given in the photos, schematic and the Fritzing stripboard layouts. I used two smaller strip boards - one to house 4 LEDs and the four switches, and the other for a blue volume level direction indicator LED, and a larger stripboard for the micro and the rotary encoder. They are connected with a 9-way ribbon cable.
 
-<img src="images/FinalSch.png" width="712" height="456" />
+<img src="https://github.com/user-attachments/assets/475d89c2-e8ab-40a3-88c1-9597bc88576d" width="712" height="456" />
 
-<img src="images/Final1.png" width="682" height="471" />
+<img src="https://github.com/user-attachments/assets/498111e3-5ab2-4290-ae0c-40686252c55f" width="682" height="471" />
 
-<img src="images/Photo1.jpg" width="600" />
+<img src="https://github.com/user-attachments/assets/984ee2a9-6af4-41ce-b225-88219dc2b542" width="600" />
 
 ### Software
 As mentioned this USB Volume, Bass, and Treble Control use a rotary encoder as the volume control with a mute/unmute switch, and the Bass and Treble controlled by four Up and Down buttons. It also has PC Keyboard LED indicators namely Caps-lock, Scroll-lock, and Num-lock. It uses an Arduino Micro (or other ATmega32u4-based) MCU and the code is based on the transition states ISR roto_sm.ino by boolrules at the Arduino forum, which gives clearly differentiated up and down triggers. The code is also based on pleriche's USB Volume Control and Caps Lock LED instructable. It requires the Nico Hood HID-Project library at github: download the library as a zip file and extract it, then copy the folder to your Arduino library folder underneath your documents folder. Because the Micro can be easily reprogrammed via its USB port, you can adapt the code to suit the characteristics of your own sound device and keyboard by substituting the media instruction used in the code with your own selection. There is a vast list of all the functions that you can use available at the Nico Hood HID Github website - examine the file named ConsumerAPI.h for all the other HID functions which can include system functions such as sleep or reboot key etc. I have included photos of the construction as it progressed. Source code is in Final.ino.
