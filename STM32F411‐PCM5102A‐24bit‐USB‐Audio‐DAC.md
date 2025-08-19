@@ -1,4 +1,4 @@
-* Corrected link to Cambridge Audio Article: [Cambridge Audio website](https://www.cambridgeaudio.com/gbr/en/blog/our-guide-usb-audio-why-should-i-use-it) comparing a dedicated USB Audio Class 1 DAC to a laptop headphone output.
+Below is the content and corrected link to the Cambridge Audio Article: [Cambridge Audio website](https://www.cambridgeaudio.com/gbr/en/blog/our-guide-usb-audio-why-should-i-use-it) comparing a dedicated USB Audio Class 1 DAC to a laptop headphone output.
 
 **Our Guide to USB Audio - Why Should I Use it?**
 
