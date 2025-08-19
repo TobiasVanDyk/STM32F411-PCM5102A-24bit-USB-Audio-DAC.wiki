@@ -4,6 +4,10 @@ Douglas Self's audio design books are also recommended on Github: [**How to lear
 
 This is the most musically sounding preamp I have built. The photograph shows the two normalization and tone control PCB's constructed in the middle 1980's, re-housed in a recent (partially) 3d-printed, case. The input level control is at the back of the case. 
 
+![DSelfPreamp1](https://github.com/user-attachments/assets/e35dbd35-7ae2-40b5-857a-6ab38a467374)
+![DSelfPreamp](https://github.com/user-attachments/assets/d7b306e4-fcab-4682-a277-b1fff47c7505)
+![pcb-layouts](https://github.com/user-attachments/assets/8c6aa64b-745c-4802-87d8-947dd9759cd7)
+
 <p align="left">
 <img src="DSelfPreamp1.jpg" width="240" />  
 <img src="DSelfPreamp.jpg" width="340" />   
