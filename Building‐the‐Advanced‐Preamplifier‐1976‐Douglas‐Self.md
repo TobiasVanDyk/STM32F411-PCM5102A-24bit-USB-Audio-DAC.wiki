@@ -20,8 +20,9 @@ Listening during the past year (2020/2021) to this preamp driving a linear-PSU-p
 </p>
 
 The Preamp electronics have been completed - only the case is left to make or print:
+
 <p align="left">
-<img src="AdvPreAmp2021Build/Completed2.jpg" width="350" />  
+<img src="https://github.com/user-attachments/assets/f4be3efd-9471-497d-82e6-f30920e4b038" width="350" />  
 </p>
 
-This turned out to be almost half the size of the 1980's based preamp, and puzzlingly it has a distinctly different sound (but neither better nor worse), than the older preamp. 
+This turned out to be almost half the size of the 1980's based preamp.
