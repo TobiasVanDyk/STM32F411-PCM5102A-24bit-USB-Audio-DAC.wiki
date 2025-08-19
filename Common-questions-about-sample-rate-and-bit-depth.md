@@ -15,4 +15,4 @@ Why is bit depth important for audio quality?
 Bit depth impacts how precisely the amplitude of a signal is measured. Higher bit depths offer more dynamic range and less distortion.
 
 What sample rate and bit depth should I use for recording?
-For most music production, 44.1 kHz at 24-bit is standard. For video, 48 kHz is often preferred.
+For most music production, 44.1 kHz at 24-bit is standard. For video, 48 kHz is often preferred. (24-bit at 192 kHz is now standard)
