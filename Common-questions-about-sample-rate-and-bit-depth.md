@@ -1,4 +1,4 @@
-*Common questions about sample rate and bit depth
+**Common questions about sample rate and bit depth**
 
 [Common questions about sample rate and bit depth](https://www.izotope.com/en/learn/digital-audio-basics-sample-rate-and-bit-depth)
 
