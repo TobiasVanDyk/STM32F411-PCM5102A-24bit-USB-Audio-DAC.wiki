@@ -36,7 +36,7 @@ But all is not lost Windows lovers; if you are using Windows you can still play 
 In addition to now being able to play up to 24-bit/192kHz music from your Windows computer, by using our Class 2 USB audio driver, you’ll also benefit from a bit perfect, distortion free connection - far better than the built in Windows driver can deliver, allowing you to enjoy music from your computer in the best possible quality.
 Our Guide to USB Audio - Why Should I Use it?
 
-Asynchronous, adaptive and synchronous USB DAC
+**Asynchronous, adaptive and synchronous USB DAC**
 
 Further to this, are the benefits of using asynchronous USB audio. A computer and a USB DAC both have their own internal clock which dictates the timing for both devices. One of the problems with USB audio transfer is that these clocks are not running at the same time.
 
