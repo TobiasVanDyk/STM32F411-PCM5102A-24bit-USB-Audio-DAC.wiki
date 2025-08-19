@@ -43,13 +43,13 @@ You can use the smaller version of the Arduino Micro namely the Sparkfun Pro Mic
 A recent addition, and even smaller MCU board that can also be used, is the **DFRobot Beetle** https://www.dfrobot.com/wiki/index.php/Beetle_SKU:DFR0282. You can use Beetle.ino for the Arduino sketch.
 
 <p align="left">
-<img src="images/Beetle0.jpg" width="400" />  
-<img src="images/Beetle2.jpg" width="400" />  
+<img src="https://github.com/user-attachments/assets/11e3699c-4ab8-468c-add0-2fd57c92adb6" width="400" />  
+<img src="https://github.com/user-attachments/assets/5aa8ca10-ca9d-4c3a-abee-e22fcea7e9e0" width="400" />  
 </p>
 
 <p align="left">
-<img src="images/Beetle3.jpg" width="400" />  
-<img src="images/Beetle4.jpg" width="400" />  
+<img src="https://github.com/user-attachments/assets/343e23d5-41c2-4ce4-91ec-d8a26187e9da" width="400" />  
+<img src="https://github.com/user-attachments/assets/15e44e2f-69e3-49cc-8be7-1f0ef80ef0ab" width="400" />  
 </p>
 
 ### Other Links
