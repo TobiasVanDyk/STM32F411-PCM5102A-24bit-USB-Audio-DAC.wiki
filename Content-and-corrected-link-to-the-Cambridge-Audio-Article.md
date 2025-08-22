@@ -1,10 +1,10 @@
-Below is the content and corrected link to the Cambridge Audio Article: [Cambridge Audio website](https://www.cambridgeaudio.com/gbr/en/blog/our-guide-usb-audio-why-should-i-use-it) comparing a dedicated USB Audio Class 1 DAC to a laptop headphone output.
+Below is the content and link to the Cambridge Audio Article: [Cambridge Audio website](https://www.cambridgeaudio.com/gbr/en/blog/our-guide-usb-audio-why-should-i-use-it) comparing a dedicated USB Audio Class 1 DAC to a laptop headphone output.
 
 **Our Guide to USB Audio - Why Should I Use it?**
 
 USB audio is a digital audio connection used to send digital music from your computer to a digital to analogue converter (DAC). But why would you use this instead of other outputs? Let us enlighten you.
 
-The reason why many people choose USB audio is due to the poor quality built in DAC in a computer. Usually computer manufacturers spend most of the overall budget on the processers and screen, leaving minimal budget for the built in DAC and audio outputs. Not good for music lovers like you and I!
+The reason why many people choose USB audio is due to the poor quality built in DAC in a computer. Usually computer manufacturers spend most of the overall budget on the processors and screen, leaving minimal budget for the built in DAC and audio outputs. Not good for music lovers like you and I!
 
 There are two classes of USB audio, Class 1 and Class 2. They can both handle high resolution music; however there is a clear distinction between the two. Let’s take a look and see what’s what.
 
@@ -14,7 +14,7 @@ So what's the difference between Class 1 and Class 2?
 
 The difference is in the resolution of music they can deliver. Class 1 will give you a BIG improvement in sound compared to your computers own headphone output, however class 2 will take you one step further. Class 1 can send up to a maximum of 24- bit/96kHz hi-res files, but if you want to play those studio master quality files you’ll need to step up to Class 2. This supports up to 24  bit/192 kHz resolution files, for those seeking absolute audio perfection. You can read more on high-res audio here.
 
-All current Cambridge Audio DACs support both of these classes. Class 1 is set up as default but this can be switched very easily either in the settings menu or by pressing and holding buttons on the front menu (details of this are in the individual product manuals). By utilising USB audio you are bypassing the internal soundcard of the computer and allowing the USB DAC to perform the Digital to Analogue conversion in much better quality. 
+All current Cambridge Audio DACs support both of these classes. Class 1 is set up as default but this can be switched very easily either in the settings menu or by pressing and holding buttons on the front menu (details of this are in the individual product manuals). By utilising USB audio you are bypassing the internal sound card of the computer and allowing the USB DAC to perform the Digital to Analogue conversion in much better quality. 
 
  
 
