@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/152c6f08-eddf-4d57-844d-c9ece316a182" width="64" height="16"/>**Copyright 1976 November Wireless World An Advanced Preamplifier** by [**Douglas Self**](http://www.douglas-self.com/ampins/library/ampartew.htm)
+<img src="https://github.com/user-attachments/assets/152c6f08-eddf-4d57-844d-c9ece316a182" width="92" height="32"/> **Copyright 1976 November Wireless World An Advanced Preamplifier** by [**Douglas Self**](http://www.douglas-self.com/ampins/library/ampartew.htm)
 
 Douglas Self's audio design books are also recommended on Github: [**How to learn modern electronics**](https://github.com/joaocarvalhoopen/How_to_learn_modern_electronics)
 
